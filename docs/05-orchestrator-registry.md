@@ -22,7 +22,7 @@ This list is maintained by SRA Governance and mirrors on-chain SRA registry stat
 
 | # | Orchestrator | Identity (`orch`) | Payout wallet | Status | Admitted (quarter / epoch) | Declaration | Registered (payer, operator) pairs |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| 1 | Initial (activation seat) | 0x97A90f5696be5E3C8d3752C92Adac287c2b4484e | 0x97A90f5696be5E3C8d3752C92Adac287c2b4484e | Active | quarter 1 | [Activation Report](quarterly-reports/FIL%20GTM%20Activation%20Report.md) | (0x5B27DbC6efeFbb5Ba8106fB19433048D60D6878F, 0xefA4ddBCe66B86B821A5A4238552b6F94C61d3fe) |
+| 1 | Initial (activation seat) | 0x97A90f5696be5E3C8d3752C92Adac287c2b4484e | 0x97A90f5696be5E3C8d3752C92Adac287c2b4484e | Active | quarter 1 | [Activation Report](quarterly-reports/FIL%20GTM%20Activation%20Report.md) | (0x5B27DbC6efeFbb5Ba8106fB19433048D60D6878F, 0x9D4f07b948E87941a4Bf4Ab335d7A7d854843d75) |
 
 Removing the sole admitted Orchestrator burns the whole service stream from the epoch the removal binds until a later `SubmitShares` with eligible volume (FIP-0118, Security Considerations). That is the launch configuration.
 
